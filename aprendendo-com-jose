@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aprendendo com José</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #8ec5fc, #e0c3fc);
+      color: #333;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      background-color: rgba(255, 255, 255, 0.7);
+      padding: 20px;
+      border-radius: 0 0 20px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      color: #333;
+      font-size: 2.5em;
+    }
+
+    .menu {
+      margin: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    button {
+      background: linear-gradient(45deg, #6a11cb, #2575fc);
+      color: white;
+      border: none;
+      padding: 15px 25px;
+      border-radius: 20px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    }
+
+    .content {
+      margin: 20px;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.7);
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      animation: fadeIn 1s;
+    }
+
+    img {
+      width: 150px;
+      margin: 15px;
+      border-radius: 15px;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 10px;
+      background-color: rgba(255, 255, 255, 0.5);
+      border-radius: 20px 20px 0 0;
+    }
+  </style>
+</head>
+<body>
+  <audio autoplay loop>
+    <source src="https://cdn.pixabay.com/audio/2022/03/09/audio_9b9c31a37b.mp3" type="audio/mpeg">
+  </audio>
+
+  <header>
+    <h1>🎓 Aprendendo com José 🎵</h1>
+    <p>Portal Educativo do 7º Ano</p>
+  </header>
+
+  <div class="menu">
+    <button onclick="mostrarMateria('portugues')">📖 Português</button>
+    <button onclick="mostrarMateria('matematica')">🧮 Matemática</button>
+    <button onclick="mostrarMateria('historia')">🏺 História</button>
+    <button onclick="mostrarMateria('geografia')">🗺️ Geografia</button>
+    <button onclick="mostrarMateria('ciencias')">🔬 Ciências</button>
+    <button onclick="mostrarMateria('espanhol')">🇪🇸 Espanhol</button>
+    <button onclick="mostrarMateria('arte')">🎨 Arte</button>
+    <button onclick="mostrarMateria('edfisica')">⚽ Educação Física</button>
+  </div>
+
+  <div id="conteudo" class="content">
+    <h2>Bem-vindo(a)! 👋</h2>
+    <p>Clique em uma matéria acima para começar a aprender de um jeito divertido e colorido!</p>
+    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Estudante animado">
+  </div>
+
+  <footer>
+    <p>💡 Site criado por José — Projeto Escolar 7º Ano 💡</p>
+  </footer>
+
+  <script>
+    const materias = {
+      portugues: {
+        titulo: "📖 Português",
+        texto: "Aprendemos gramática, interpretação de texto e ortografia para entender e usar melhor nossa língua. É importante para escrever bem e se comunicar com clareza.",
+        img: "https://cdn-icons-png.flaticon.com/512/3132/3132693.png"
+      },
+      matematica: {
+        titulo: "🧮 Matemática",
+        texto: "No 7º ano estudamos frações, potências, expressões numéricas e geometria. A matemática ajuda a resolver problemas e pensar com lógica!",
+        img: "https://cdn-icons-png.flaticon.com/512/1048/1048953.png"
+      },
+      historia: {
+        titulo: "🏺 História",
+        texto: "Conhecemos civilizações antigas, como Grécia e Roma, e entendemos como o passado influencia o presente.",
+        img: "https://cdn-icons-png.flaticon.com/512/3036/3036960.png"
+      },
+      geografia: {
+        titulo: "🗺️ Geografia",
+        texto: "Aprendemos sobre o espaço geográfico, climas, países e como as pessoas vivem em diferentes regiões do planeta.",
+        img: "https://cdn-icons-png.flaticon.com/512/1484/1484569.png"
+      },
+      ciencias: {
+        titulo: "🔬 Ciências",
+        texto: "Estudamos corpo humano, energia, ecossistemas e química básica. A ciência nos ajuda a entender o mundo natural!",
+        img: "https://cdn-icons-png.flaticon.com/512/2942/2942920.png"
+      },
+      espanhol: {
+        titulo: "🇪🇸 Espanhol",
+        texto: "Aprendemos cumprimentos, números, cores e frases básicas. O espanhol é uma das línguas mais faladas do mundo!",
+        img: "https://cdn-icons-png.flaticon.com/512/197/197593.png"
+      },
+      arte: {
+        titulo: "🎨 Arte",
+        texto: "Conhecemos artistas, técnicas de pintura, escultura e expressamos nossas emoções por meio da criatividade.",
+        img: "https://cdn-icons-png.flaticon.com/512/616/616408.png"
+      },
+      edfisica: {
+        titulo: "⚽ Educação Física",
+        texto: "Cuidamos do corpo, aprendemos esportes, regras e trabalhamos em equipe para ter uma vida saudável.",
+        img: "https://cdn-icons-png.flaticon.com/512/1046/1046784.png"
+      }
+    };
+
+    function mostrarMateria(m) {
+      const mat = materias[m];
+      document.getElementById('conteudo').innerHTML = `
+        <h2>${mat.titulo}</h2>
+        <p>${mat.texto}</p>
+        <img src="${mat.img}" alt="${mat.titulo}">
+      `;
+    }
+  </script>
+</body>
+</html>
